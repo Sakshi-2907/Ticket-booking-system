@@ -36,15 +36,7 @@ StagePass provides a responsive Midnight Navy & Cyan/Amber experience for browsi
 
 | View | Preview |
 | --- | --- |
-| **Login** | ![StagePass Login](screenshots/login.png) |
-| **Register** | ![StagePass Register](screenshots/register.png) |
-| **Event Discovery** | ![StagePass Events Discovery](screenshots/events-discovery.png) |
-| **Booking Modal** | ![StagePass Booking Modal](screenshots/booking-modal.png) |
-| **Event Details** | ![StagePass Event Details](screenshots/event-details.png) |
-| **My Bookings** | ![StagePass My Bookings](screenshots/my-bookings.png) |
-| **Admin Console** | ![StagePass Admin Console](screenshots/admin-console.png) |
-| **Create Event** | ![StagePass Create Event](screenshots/create-event.png) |
-| **Mobile Navigation** | ![StagePass Mobile View](screenshots/mobile-events.png) |
+| **Login** | ![StagePass Login](event-ticket-booking/screenshots/login.png) |
 
 ## Installation & Setup
 
